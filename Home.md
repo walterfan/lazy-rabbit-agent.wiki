@@ -5,7 +5,7 @@ Welcome to the lazy-rabbit-agent wiki!
 A LLM Agent for daily work
 
 ## Tech Stack
-* [LangChain]
-* [FastAPI]
-* [Celery]
-* [MemGraph]
+* [LangChain](langchain-tips)
+* [FastAPI](fastapi-tips)
+* [Celery](celery-tips)
+* [MemGraph](memgraph-tips)
