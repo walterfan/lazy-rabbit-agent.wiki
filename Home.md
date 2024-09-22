@@ -4,6 +4,10 @@ Welcome to the lazy-rabbit-agent wiki!
 
 A LLM Agent for daily work
 
+## Guide
+
+* [Effective prompting](effective-prompting)
+
 ## Tech Stack
 * [LangChain](langchain-tips)
 * [FastAPI](fastapi-tips)
