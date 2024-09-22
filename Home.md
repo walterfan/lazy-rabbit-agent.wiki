@@ -9,3 +9,4 @@ A LLM Agent for daily work
 * [FastAPI](fastapi-tips)
 * [Celery](celery-tips)
 * [MemGraph](memgraph-tips)
+* [Vue](vue-tips)
