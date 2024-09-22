@@ -10,3 +10,7 @@ A LLM Agent for daily work
 * [Celery](celery-tips)
 * [MemGraph](memgraph-tips)
 * [Vue](vue-tips)
+
+## Reference
+* [fastapi_best_architecture](https://github.com/fastapi-practices/fastapi_best_architecture)
+* [fastapi_best_architecture_ui](https://github.com/fastapi-practices/fastapi_best_architecture_ui)
